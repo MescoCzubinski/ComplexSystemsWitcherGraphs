@@ -2,7 +2,7 @@
 
 A student project for the Complex Systems course: a weighted social network of Witcher saga characters. It analyses centrality, communities, motifs and random-network models, and ends with a custom edge-anomaly detection algorithm.
 
-![Witcher characters graph](src/centrality/figures/graph.png)
+![Witcher characters graph](docs/graph_readme.png)
 
 ## Requirements
 
